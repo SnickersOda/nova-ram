@@ -1,0 +1,22 @@
+#include <winver.h>
+1 ICON "nova.ico"
+1 24 "nova.manifest"
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "040904B0"
+  BEGIN
+   VALUE "FileDescription","NOVA RAM - RAM optimizer"
+   VALUE "ProductName","NOVA RAM"
+   VALUE "FileVersion","1.0.0.0"
+   VALUE "OriginalFilename","NOVA RAM.exe"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation",0x409,1200
+ END
+END
